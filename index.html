@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="">
+        <div class="field">
+            <label for="txtName">Product name:</label>
+            <input type="text" name="txtName" id="txtName" required>
+        </div>
+        <div class="field">
+            <label for="txtBrand">Brand:</label>
+            <input type="text" name="txtBrand" id="txtBrand" required>
+        </div class="field">
+        <div class="field">
+            <label for="typeProducts">Product type:</label>
+            <select name="typeProducts" id="typeProducts" required>
+                <option value="" disabled selected hidden></option>
+                <option value="opt1">Food</option>
+                <option value="opt2">Drinks</option>
+                <option value="opt3">Cleaning</option>
+                <option value="opt4">Personal Hygiene</option>
+                <option value="opt5">Other</option>
+            </select>
+        </div>
+        <div class="field">
+            <label for="quantity">Quantity in stock:</label>
+            <input type="number" name="quantity" id="quantity" required>
+        </div>
+        <div class="field">
+            <label for="txtUniValue">Unit Value:</label>
+            <input type="text" name="txtUniValue" id="txtUniValue" required>
+        </div>
+        <div class="field">
+            <label for="txtCode">Barcode:</label>
+            <input type="text" name="txtCode" id="txtCode" required>
+        </div>
+        <div class="field">
+            <label for="fabricationData">Fabrication data:</label>
+            <input type="date" name="fabricationData" id="fabricationData" required>
+        </div>
+        <div class="field">
+            <label for="expirationDate">Expiration date:</label>
+            <input type="date" name="expirationDate" id="expirationDate" required>
+        </div>
+        <div class="field">
+            <label for="txtSupplier">Supplier:</label>
+            <input type="text" name="txtSupplier" id="txtSupplier" required>
+        </div>
+        <div class="field">
+            <label for="description">Description:</label>
+            <textarea name="description" id="description" rows="4"></textarea>
+        </div>
+        <input type="submit" name="send" id="send">
+    </form>
+</body>
+</html>
